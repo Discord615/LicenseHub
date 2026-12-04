@@ -85,7 +85,8 @@
       "email": "tanakamaricris@gmail.com",
       "machineIds": [
         "ID-C0546B7D258027D4",
-        "ID-407D0B808314F1C4"
+        "ID-407D0B808314F1C4",
+        "ID-63EF4552F279D3B0"
       ],
       "expires": "2035-11-19",
       "status": "active"
@@ -110,7 +111,8 @@
     {
       "email": "hnbmiro.work@gmail.com",
       "machineIds": [
-        "ID-63EF4552F279D3B0"
+        "ID-63EF4552F279D3B0",
+        "ID-FD591FB3BF443765"
       ],
       "expires": "2035-11-24",
       "status": "active"
