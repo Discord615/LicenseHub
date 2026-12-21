@@ -156,6 +156,14 @@
       ],
       "expires": "2030-12-15",
       "status": "active"
+    },
+    {
+      "email": "nrmnguerrero21@gmail.com",
+      "machineIds": [
+        "ID-BBE3C8A458F31AAA"
+      ],
+      "expires": "2027-12-21",
+      "status": "active"
     }
   ]
 }
